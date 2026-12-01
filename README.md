@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0056-merge-intervals) |
+| [0084-largest-rectangle-in-histogram](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0084-largest-rectangle-in-histogram) |
 | [0139-word-break](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0322-coin-change) |
@@ -396,6 +397,7 @@
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [0880-decoded-string-at-index](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0880-decoded-string-at-index) |
@@ -445,6 +447,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0503-next-greater-element-ii) |
 | [2617-minimum-number-of-visited-cells-in-a-grid](https://github.com/the-sahilsuman/DSA-Learning/tree/master/2617-minimum-number-of-visited-cells-in-a-grid) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/the-sahilsuman/DSA-Learning/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -644,4 +647,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/the-sahilsuman/DSA-Learning/tree/master/3934-smallest-unique-subarray) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
