@@ -161,6 +161,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0010-regular-expression-matching) |
+| [0071-simplify-path](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0139-word-break) |
 | [0301-remove-invalid-parentheses](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0301-remove-invalid-parentheses) |
@@ -394,6 +395,7 @@
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0071-simplify-path) |
 | [0503-next-greater-element-ii](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [0880-decoded-string-at-index](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0880-decoded-string-at-index) |
