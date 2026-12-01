@@ -16,6 +16,7 @@
 | [0621-task-scheduler](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0621-task-scheduler) |
 | [0691-stickers-to-spell-word](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0691-stickers-to-spell-word) |
 | [0721-accounts-merge](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0721-accounts-merge) |
+| [0735-asteroid-collision](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [0835-image-overlap](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0990-satisfiability-of-equality-equations](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0990-satisfiability-of-equality-equations) |
@@ -394,6 +395,7 @@
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [0880-decoded-string-at-index](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0880-decoded-string-at-index) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/the-sahilsuman/DSA-Learning/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -494,6 +496,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/the-sahilsuman/DSA-Learning/tree/master/0735-asteroid-collision) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/the-sahilsuman/DSA-Learning/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/the-sahilsuman/DSA-Learning/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2402-meeting-rooms-iii](https://github.com/the-sahilsuman/DSA-Learning/tree/master/2402-meeting-rooms-iii) |
